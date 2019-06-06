@@ -1,0 +1,1 @@
+![](https://github.com/ChoiysApple/Price_This/blob/master/documents/Concept_image/comment/bottomMenu_comment.png?raw=true)
